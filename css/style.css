@@ -1,0 +1,325 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter', sans-serif;
+background:#f2f2f5;
+color:#2f2f35;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:25px 80px;
+}
+
+.logo img{
+width:35px;
+}
+
+nav{
+display:flex;
+gap:40px;
+}
+
+.subtext_unimar{
+color:#000000;
+font-size:18px;
+margin-left: 415px;
+}
+
+nav a{
+text-decoration:none;
+color:#555;
+font-size:16px;
+}
+
+.login{
+background:#4A8FE7;
+color:white;
+border:none;
+padding:10px 28px;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px;
+}
+
+.texto h1{
+font-size:110px;
+line-height:100px;
+}
+
+.texto p{
+font-size:28px;
+margin-top:20px;
+color:#555;
+}
+
+.imagem img{
+width:520px;
+}
+
+/* TRILHAS */
+
+.trilhas{
+display:flex;
+justify-content:space-between;
+padding:100px 80px;
+gap:80px;
+}
+
+.trilhas-left{
+max-width:550px;
+}
+
+.trilhas-left h2{
+font-size:38px;
+margin-bottom:20px;
+}
+
+.trilhas-left .sub{
+color:#666;
+margin-bottom:40px;
+}
+
+.imagem-plataforma img{
+width:420px;
+}
+
+.trilhas-right{
+display:flex;
+flex-direction:column;
+gap:30px;
+}
+
+.card{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.icon{
+color:#4A8FE7;
+font-weight:700;
+font-size:28px;
+}
+
+.destaque{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* SOBRE */
+
+.sobre{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:100px 80px;
+gap:80px;
+}
+
+.sobre-texto{
+max-width:500px;
+}
+
+.sobre-texto h2{
+font-size:36px;
+margin-bottom:25px;
+}
+
+.sobre-imagem{
+width:450px;
+height:250px;
+background:#e5e5e5;
+border-radius:10px;
+}
+
+/* FUNCIONA */
+
+.funciona{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:100px 80px;
+gap:80px;
+}
+
+.funciona-img{
+width:450px;
+height:250px;
+background:#e5e5e5;
+border-radius:10px;
+}
+
+.funciona-texto{
+max-width:520px;
+}
+
+.funciona-texto h2{
+font-size:36px;
+margin-bottom:20px;
+}
+
+/* FEEDBACKS */
+
+.feedbacks{
+padding:80px;
+}
+
+.feedbacks h2{
+font-size:32px;
+margin-bottom:40px;
+}
+
+.cards-feedback{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.card-feedback{
+background:white;
+padding:25px;
+border-radius:12px;
+}
+
+.perfil{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:10px;
+}
+
+.perfil img{
+width:40px;
+height:40px;
+border-radius:50%;
+}
+
+/* ===================== */
+/* FAQ */
+/* ===================== */
+
+.faq{
+padding:100px 80px;
+}
+
+.faq-container{
+max-width:700px;
+}
+
+.faq h2{
+font-size:36px;
+margin-bottom:40px;
+color:#2f2f35;
+}
+
+.pergunta{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+border-bottom:1px solid #bbb;
+font-size:18px;
+color:#333;
+cursor:pointer;
+}
+
+.seta{
+color:#4A8FE7;
+font-size:20px;
+}
+
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+
+footer{
+position:relative;
+background:#f2f2f5;
+padding:60px 80px;
+overflow:hidden;
+}
+
+.footer-container{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+gap:60px;
+}
+
+.footer-logo img{
+width:40px;
+}
+
+.footer-contato h4,
+.footer-links h4,
+.footer-redes h4{
+margin-bottom:10px;
+font-size:16px;
+}
+
+.footer-links p{
+margin-bottom:5px;
+color:#555;
+cursor:pointer;
+}
+
+.footer-contato p{
+color:#555;
+}
+
+/* REDES */
+
+.redes{
+display:flex;
+gap:10px;
+margin-top:10px;
+}
+
+.rede{
+width:30px;
+height:30px;
+background:#e4e4e4;
+border-radius:6px;
+}
+
+/* FORMAS AZUIS */
+
+.footer-decor-left{
+position:absolute;
+left:-80px;
+bottom:-80px;
+width:200px;
+height:200px;
+background:#0c4a8a;
+border-radius:50%;
+}
+
+.footer-decor-right{
+position:absolute;
+right:-80px;
+bottom:-80px;
+width:200px;
+height:200px;
+background:#0c4a8a;
+border-radius:50%;
+}
